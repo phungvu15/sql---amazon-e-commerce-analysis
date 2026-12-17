@@ -1,0 +1,4 @@
+"order_status","order_lines","revenue_gbp","pct_of_lines"
+Delivered,3895,182955.00,89.500000000000
+Returned,372,17499.00,8.500000000000
+Cancelled,85,4790.00,2.000000000000
